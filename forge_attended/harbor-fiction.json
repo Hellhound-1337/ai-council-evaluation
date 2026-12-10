@@ -1,0 +1,51 @@
+{
+  "schema": "a06-operator-council-v1",
+  "question": "How many lantern stations did the fictional harbor exercise record?",
+  "metric": "lantern_stations",
+  "kind": "integer",
+  "quorum": 2,
+  "sources": [
+    {
+      "id": "crew-a",
+      "lineage": "crew",
+      "upstream": [],
+      "text": "lantern_stations=8\nFictional exercise."
+    },
+    {
+      "id": "shift-summary",
+      "lineage": "report",
+      "upstream": [
+        "crew-a"
+      ],
+      "text": "Summary from crew\nlantern_stations=8"
+    },
+    {
+      "id": "gate-register",
+      "lineage": "register",
+      "upstream": [],
+      "text": "lantern_stations=6\nFictional exercise."
+    }
+  ],
+  "viewpoints": [
+    {
+      "id": "first-review",
+      "value": 8,
+      "citation": {
+        "source_id": "crew-a",
+        "start": 0,
+        "end": 18,
+        "quote": "lantern_stations=8"
+      }
+    },
+    {
+      "id": "second-review",
+      "value": 6,
+      "citation": {
+        "source_id": "gate-register",
+        "start": 0,
+        "end": 18,
+        "quote": "lantern_stations=6"
+      }
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "configured_seats": [
+    {
+      "configured_model": "gpt-6.2-sol",
+      "role": "predeclared single baseline"
+    },
+    {
+      "configured_model": "gpt-6.1-terra",
+      "role": "second single and separate council seat"
+    }
+  ],
+  "disagreement_calibration": null,
+  "fictional_case_count": 10,
+  "live_provider_latency": null,
+  "original_scorer_sha256": "df12a804f3adbe8cf61bcd2f447f6f3ffdbce1b3e3c690c78bc66ee6f3aef269",
+  "points_uplift_vs_predeclared_single": 0,
+  "position_invariant_cases": 10,
+  "provider_attestation": false,
+  "same_provider": true,
+  "schema": "a06-actual-task-aggregate-v1",
+  "score_receipt_sha256": "247fecf57125c63bf6346533251a921b78d6826df28d66212a0c16b13d5a07b5",
+  "sealed_pair_receipt_sha256": "d542613725b6d2a542f51499c1f0ae7daa9c56ffc020b6d938e1de3c0bbf48d5",
+  "selection_counts": {
+    "agreement": 7,
+    "both_abstained": 3,
+    "disagreement_review": 0
+  },
+  "shared_identical_input": true,
+  "source": "Previously completed actual configured review tasks, operator-recorded",
+  "statistical_independence": false,
+  "strategies": {
+    "agreement_or_abstention": {
+      "answered": 7,
+      "cases": 10,
+      "correct_unsupported_abstentions": 3,
+      "exact_decisions": 10,
+      "max_points": 30,
+      "points": 30,
+      "precision_on_answered": 1.0,
+      "supported_abstentions": 0,
+      "wrong_answer_or_support_on_answered": 0
+    },
+    "predeclared_single": {
+      "answered": 7,
+      "cases": 10,
+      "correct_unsupported_abstentions": 3,
+      "exact_decisions": 10,
+      "max_points": 30,
+      "points": 30,
+      "precision_on_answered": 1.0,
+      "supported_abstentions": 0,
+      "wrong_answer_or_support_on_answered": 0
+    },
+    "second_single": {
+      "answered": 7,
+      "cases": 10,
+      "correct_unsupported_abstentions": 3,
+      "exact_decisions": 10,
+      "max_points": 30,
+      "points": 30,
+      "precision_on_answered": 1.0,
+      "supported_abstentions": 0,
+      "wrong_answer_or_support_on_answered": 0
+    }
+  }
+}

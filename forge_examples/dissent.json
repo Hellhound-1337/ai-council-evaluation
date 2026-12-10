@@ -1,0 +1,59 @@
+{
+  "schema": "a06-operator-council-v1",
+  "question": "How many fictional potted maples are present?",
+  "metric": "maples",
+  "kind": "integer",
+  "quorum": 2,
+  "sources": [
+    {
+      "id": "walk",
+      "lineage": "site-walk",
+      "upstream": [],
+      "text": "North row count after the walk.\nmaples = 14\n"
+    },
+    {
+      "id": "ledger",
+      "lineage": "desk-ledger",
+      "upstream": [],
+      "text": "Separate illustrative stock ledger.\nmaples = 14\n"
+    },
+    {
+      "id": "notebook",
+      "lineage": "extra-notebook",
+      "upstream": [],
+      "text": "Garden estimate recorded at another time.\nmaples = 18\n"
+    }
+  ],
+  "viewpoints": [
+    {
+      "id": "reader",
+      "value": 14,
+      "citation": {
+        "source_id": "walk",
+        "start": 32,
+        "end": 43,
+        "quote": "maples = 14"
+      }
+    },
+    {
+      "id": "reviewer",
+      "value": 14,
+      "citation": {
+        "source_id": "ledger",
+        "start": 36,
+        "end": 47,
+        "quote": "maples = 14"
+      }
+    },
+    {
+      "id": "skeptic",
+      "value": 18,
+      "citation": {
+        "source_id": "notebook",
+        "start": 42,
+        "end": 53,
+        "quote": "maples = 18"
+      }
+    }
+  ]
+}

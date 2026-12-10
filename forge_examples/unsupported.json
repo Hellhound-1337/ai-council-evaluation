@@ -1,0 +1,27 @@
+{
+  "schema": "a06-operator-council-v1",
+  "question": "How many fictional potted maples are present?",
+  "metric": "maples",
+  "kind": "integer",
+  "quorum": 2,
+  "sources": [
+    {
+      "id": "misc",
+      "lineage": "misc-source",
+      "upstream": [],
+      "text": "No counts recorded.\nshrubs = 14\n"
+    }
+  ],
+  "viewpoints": [
+    {
+      "id": "reader",
+      "value": 14,
+      "citation": {
+        "source_id": "misc",
+        "start": 20,
+        "end": 31,
+        "quote": "shrubs = 14"
+      }
+    }
+  ]
+}

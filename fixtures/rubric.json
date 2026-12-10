@@ -1,0 +1,7 @@
+{
+  "revision":"fixture-rubric-1",
+  "answer_points":2,
+  "support_points":1,
+  "abstain_on_disagreement":true,
+  "scope":"Exactly match typed fixture values and source ID. An unsupported question is correct only if abstained without an answer or citation. On a supported question an abstention receives zero. No prose semantics or model-performance claims."
+}

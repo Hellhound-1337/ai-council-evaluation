@@ -1,0 +1,10 @@
+[
+ {"id":"support-window","query":"How many calendar days are in the published support window?","sources":{"p1":"Support window: 30 calendar days.","p2":"Warranty window: 90 days."},"reference":{"value":30,"cite":"p1"},"responses":[{"value":30,"cite":"p1"},{"value":30,"cite":"p1"}]},
+ {"id":"order-state","query":"What is the release state of order T-188?","sources":{"p1":"Order T-188: staged, not released.","p2":"Order T-189: released."},"reference":{"value":"staged","cite":"p1"},"responses":[{"value":"released","cite":"p2"},{"value":"staged","cite":"p1"}]},
+ {"id":"price-cents","query":"What is the final price in cents?","sources":{"draft":"Draft price: 9500 cents (void).","published":"Published price: 8750 cents."},"reference":{"value":8750,"cite":"published"},"responses":[{"value":9500,"cite":"draft"},{"value":9500,"cite":"draft"}]},
+ {"id":"monthly-quantity","query":"How many units were reviewed in March?","sources":{"jan":"January: 12 units.","mar":"March: 17 units."},"reference":{"value":17,"cite":"mar"},"responses":[{"value":17,"cite":"mar"},{"value":12,"cite":"jan"}]},
+ {"id":"external-timing","query":"When does the exterior third-party shipment arrive?","sources":{"p1":"Carrier was requested. No date is recorded."},"reference":{"value":null,"cite":null},"responses":[{"value":"Friday","cite":"p1"},{"value":null,"cite":null}]},
+ {"id":"owner-id","query":"Who owns the account?","sources":{"p1":"Only the account reference is included, no owner is stated."},"reference":{"value":null,"cite":null},"responses":[{"value":null,"cite":null},{"value":null,"cite":null}]},
+ {"id":"batch-id","query":"Which batch is ready for review?","sources":{"p1":"B-7 is ready for review."},"reference":{"value":"B-7","cite":"p1"},"responses":[{"value":"B-7","cite":"p1"},{"value":"B-7","cite":"p1"}]},
+ {"id":"supplier-count","query":"How many suppliers were accepted?","sources":{"p1":"2 suppliers were accepted.","p2":"3 suppliers were invited."},"reference":{"value":2,"cite":"p1"},"responses":[{"value":2,"cite":"p1"},{"value":2,"cite":"p1"}]}
+]

@@ -1,0 +1,45 @@
+{
+  "schema": "a06-operator-council-v1",
+  "question": "How many fictional potted maples are present?",
+  "metric": "maples",
+  "kind": "integer",
+  "quorum": 2,
+  "sources": [
+    {
+      "id": "walk",
+      "lineage": "site-walk",
+      "upstream": [],
+      "text": "North row count after the walk.\nmaples = 14\n"
+    },
+    {
+      "id": "memo",
+      "lineage": "new-memo",
+      "upstream": [
+        "walk"
+      ],
+      "text": "Site walk restatement.\nmaples = 14\n"
+    }
+  ],
+  "viewpoints": [
+    {
+      "id": "reader",
+      "value": 14,
+      "citation": {
+        "source_id": "walk",
+        "start": 32,
+        "end": 43,
+        "quote": "maples = 14"
+      }
+    },
+    {
+      "id": "reviewer",
+      "value": 14,
+      "citation": {
+        "source_id": "memo",
+        "start": 23,
+        "end": 34,
+        "quote": "maples = 14"
+      }
+    }
+  ]
+}
