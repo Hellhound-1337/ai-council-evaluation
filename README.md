@@ -1,36 +1,30 @@
 # AI Council Evaluation
 
-Compare multiple recorded advisers, surface source disagreement, and preserve justified abstentions.
+If two reviewers quote the same report, how many sources do we have? One. This tool traces the quotation back to its source before counting agreement.
 
-## Run locally
+## Try the local example
 
-Use Python 3.12 and the standard library. Run from this directory. 
+From the repository root, use Python 3.12 and its standard library.
 
-    python3.12 -B operator_workspace.py --port 0
+```sh
+python3.12 -B operator_workspace.py --port 0
+```
 
-Open the printed loopback URL and stop with Ctrl+C.
+Open the local URL printed in the terminal. Open the fictional role-packet review. Compare a supported answer with an unresolved conflict. Check the quotation, the source it came from and which other records depend on it. The workspace replays recorded responses offline. Stop the server with Ctrl+C.
 
-## Demonstration
+## What the comparison shows
 
-Open the fictional source review and inspect disagreements. A recorded assessment does not make a source independent.
+A separate hosted comparison gave the council and a single reader of the full evidence 7/7 each. The council retained three supported answers and withheld both conflicts. The trial was too small to establish an advantage. Giving the baseline only one source would have confounded access with judgment.
 
-## Test what the council adds before counting its votes
+## Command-line check
 
-The attended path builds scoped role packets from a source record, imports recorded responses for those packets, validates exact quotations, then inspects source lineage and contradictions before a disposition. Copies or related reports do not become independent corroboration because two reviewers saw them. The operator can read the evidence and keep a conflict unresolved. The comparison model is a single full-evidence reader; a weaker one-source baseline would make the council look better simply because it saw more.
+```sh
+python3.12 -B operator_workspace.py verify-audit --help
+```
 
-The small predeclared hosted trial gave both approaches 7/7, retaining three supported answers and withholding both conflicts in the council. That is reproducible evidence of the tested safety behavior, not an improvement over the baseline. The useful next work is a larger independent fixture set with difficulty and dependence pre-registered, showing disagreement and decision quality rather than using response count as the outcome.
+The verifier expects a local packet and an audit file. Help shows the argument order without running an evaluation.
 
-**Reproduce:** From the repository root run `python3.12 -B operator_workspace.py --port 0`. Open the printed local address and select the fictional attended role-packet review. Compare a supported case and a contradiction, read back the source and scope, and stop with Ctrl+C. The portable demonstration reads stored responses; the earlier hosted inference was a separate test.
-
-## Checkout map
-
-- [operator_workspace.py](operator_workspace.py)
-
-## Visual evidence
-
-No screenshot is bundled with this review snapshot. The professional case study retains the existing labeled visual evidence.
-
-[Professional case study: decisions, findings and limits](https://app.notion.com/p/43298b9d1809810da87ec48b4a8fb414)
+[Entry point](operator_workspace.py) · [Private case study](https://app.notion.com/p/43298b9d1809810da87ec48b4a8fb414)
 
 ## Sources and redistribution
 
