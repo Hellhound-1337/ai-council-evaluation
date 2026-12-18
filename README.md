@@ -26,9 +26,7 @@ The small predeclared hosted trial gave both approaches 7/7, retaining three sup
 
 - [operator_workspace.py](operator_workspace.py)
 
-## Visual evidence
-
-No screenshot is bundled with this review snapshot. The professional case study retains the existing labeled visual evidence.
+## Case study
 
 [Professional case study: decisions, findings and limits](https://app.notion.com/p/43298b9d1809810da87ec48b4a8fb414)
 
