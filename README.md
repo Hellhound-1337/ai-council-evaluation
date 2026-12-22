@@ -1,6 +1,6 @@
 # AI Council Evaluation
 
-Compare multiple recorded advisers, surface source disagreement, and preserve justified abstentions.
+Agreement is not automatically evidence. Compare multiple recorded advisers, expose disagreements in the source material and retain justified abstentions.
 
 ## Run locally
 
@@ -28,8 +28,8 @@ The small predeclared hosted trial gave both approaches 7/7, retaining three sup
 
 ## Case study
 
-[Professional case study: decisions, findings and limits](https://app.notion.com/p/43298b9d1809810da87ec48b4a8fb414)
+[Portfolio case index](https://app.notion.com/p/43d98b9d1809817ba545c5c5d28013b0)
 
 ## Sources and redistribution
 
-Private review snapshot; no public distribution license is granted here.
+Portfolio demonstration. Copyright remains with the author; no public reuse license has been granted. See source notices for third-party data.
